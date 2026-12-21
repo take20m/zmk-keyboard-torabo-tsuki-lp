@@ -168,10 +168,10 @@
 
         CMD_SLOW {
             bindings = <
-&none              &none           &kp UP_ARROW    &none            &none      &trans     &trans     &trans          &kp LS(LG(NUMBER_4))  &kp LS(LG(NUMBER_5))
-&kp ESC            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LA(V)  &none      &trans     &mkp MB2        &trans                &kp DELETE
-&kp LG(LA(C_PWR))  &kp HOME        &none           &mkp MB1         &mkp MB2   &kp LA(Z)  &trans     &trans          &trans                &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)  &kp LS(LG(NUMBER_2))
-&trans             &trans          &trans          &trans           &trans     &trans     &kp LANG2  &kp LANGUAGE_1  &kp LG(LS(NUMBER_2))  &trans
+&none              &none           &kp UP_ARROW    &none            &none      &trans     &trans     &trans          &kp LS(LG(LC(NUMBER_4)))  &kp LS(LG(NUMBER_5))
+&kp ESC            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LA(V)  &none      &trans     &mkp MB2        &trans                    &kp DELETE
+&kp LG(LA(C_PWR))  &kp HOME        &none           &mkp MB1         &mkp MB2   &kp LA(Z)  &trans     &trans          &trans                    &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)  &kp LS(LG(NUMBER_2))
+&trans             &trans          &trans          &trans           &trans     &trans     &kp LANG2  &kp LANGUAGE_1  &kp LG(LS(NUMBER_2))      &trans
             >;
         };
 
